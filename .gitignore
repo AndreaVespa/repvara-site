@@ -1,0 +1,13 @@
+# Private credentials must never be added to this public static site.
+.env
+.env.*
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.dpapi
+node_modules/
+.DS_Store
